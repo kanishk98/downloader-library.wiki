@@ -4,4 +4,4 @@ As part of the brainstorming for this year's [GSoC](https://summerofcode.withgoo
 
 This is a basic start to what I intend to develop over the summer with Mozilla. I took cues from [PRDownloader](https://github.com/MindorksOpenSource/PRDownloader) and [Fetch](https://github.com/tonyofrancis/Fetch) for this task. 
 
-I've organised this wiki based on the features in this project, and also explained wherever necessary _what_ my test validate and _how_. 
+I've organised this wiki based on the features in this project, and also explained wherever necessary _what_ my test validate and _how_. It's mostly intended for Android developers looking for a quick solution to scheduling, pausing, resuming, and (eventually) managing downloads.
