@@ -1,0 +1,4 @@
+> Limitation: Due to lack of time, I've only added functionality for resuming the last-paused download so far. Of course, I save all paused downloads in `SharedPreferences`, so fixing this is simply a matter of displaying all saved downloads in `MainActivity.java`. Will get to it in due time. :)
+
+Resuming downloads for HTTP/HTTPS is a simple task. We re-schedule a download (which had already started, so when the alarm to fire off downloads is set at its `scheduledTime`, it's already past that, and resuming is immediate provided no other downloads are going on) by calling `MozillaDownloader.scheduleDownload(MozillaDownload download)`. Now, in `DownloadExecutor.java`, we check for the length of the file at the download's `targetPath` and then use the `Range` header property to start downloading the file again from the appropriate byte. 
+
