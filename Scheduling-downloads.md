@@ -23,3 +23,5 @@ Note that the time set for the download above will cause the download to start i
 When you call `downloader.scheduleDownload(download)`, the library makes a call to `AlarmManager` to set an alarm for the scheduled time of the download and then let `DownloadService.java` take over things from there. 
 
 > Please note that `DownloadService.java` is an `IntentService`. If you schedule two downloads in quick succession, the `AlarmManager` will fire an alarm, but `DownloadService` will only begin the second download when the first is over because of its queuing nature. 
+
+It's important to note that I've chosen to use `FileChannel` from the `java.nio` package for saving the file to disk. I found out from [this Oracle doc](https://docs.oracle.com/javase/7/docs/api/java/nio/channels/FileChannel.html) that this allows for OS optimizations to help saving faster, but I'd love to know if I have the wrong idea or if there's a better approach. 
